@@ -1,0 +1,111 @@
+{
+  "username": "ayushubhad",
+  "shortName": "AYUSH",
+  "role": "Full Stack developer | Solving real world problems by building scalable apps and creating Digital experiences.",
+  "location": "Mumbai, India",
+  "avatar": "profile/avatar.jpg",
+  "avatarCrop": "full",
+  "about": [
+    {
+      "message": "building ZenithWealth, your own personal CFO"
+    },
+    {
+      "message": "mastering DSA and learning enterprise technologies"
+    },
+    {
+      "message": "built LabelLens, a compliance checker for packaged commodities"
+    },
+    {
+      "message": "started my development journey by building Wanderlust, a travel accommodation"
+    }
+  ],
+  "stack": [
+    { "name": "Java", "slug": "java" },
+    { "name": "MongoDB", "slug": "mongodb" },
+    { "name": "Node.js", "slug": "nodedotjs" },
+    { "name": "Express.js", "slug": "express" },
+    { "name": "TypeScript", "slug": "typescript" },
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "React", "slug": "react" },
+    { "name": "Redux", "slug": "redux" },
+    { "name": "HTML5", "slug": "html5" },
+    { "name": "Git", "slug": "git" },
+    { "name": "GitHub", "slug": "github" },
+    { "name": "CI/CD", "slug": "githubactions" },
+    { "name": "Docker", "slug": "docker" },
+    { "name": "AWS", "slug": "amazonwebservices" },
+    { "name": "Tailwind CSS", "slug": "tailwindcss" },
+    { "name": "Spring Boot", "slug": "springboot" }
+  ],
+  "projects": [
+    {
+      "name": "ZenithWealth",
+      "url": "https://github.com/ayushubhad/Zenithwealth",
+      "description": "Your own personal CFO.",
+      "language": "TypeScript"
+    },
+    {
+      "name": "Wanderlust",
+      "url": "https://github.com/ayushubhad/Wanderlust",
+      "description": "A travel accommodation booking app.",
+      "language": "JavaScript"
+    },
+    {
+      "name": "LabelLens",
+      "url": "https://github.com/httpsaryxn/LabelLens-Legal-Metrology-Compliance-Platform",
+      "description": "Legal Metrology compliance platform.",
+      "language": "Dart"
+    }
+  ],
+  "links": [
+    {
+      "name": "Instagram",
+      "handle": "@ayush_ubhad",
+      "url": "https://www.instagram.com/ayush_ubhad",
+      "slug": "instagram"
+    },
+    {
+      "name": "GitHub",
+      "handle": "@ayushubhad",
+      "url": "https://github.com/ayushubhad",
+      "slug": "github"
+    },
+    {
+      "name": "LinkedIn",
+      "handle": "ayush-ubhad",
+      "url": "https://www.linkedin.com/in/ayush-ubhad",
+      "slug": "linkedin"
+    },
+    {
+      "name": "Email",
+      "handle": "ayushubhad2708@gmail.com",
+      "url": "mailto:ayushubhad2708@gmail.com",
+      "slug": "gmail"
+    }
+  ],
+  "palette": {
+    "accent": ["#29BFD6", "#2967D6", "#4029D6"],
+    "light": {
+      "card": "#F4F8FC",
+      "border": "#D1E2F2",
+      "text": "#0B162C",
+      "secondary": "#526582",
+      "accent1": "#29BFD6",
+      "accent2": "#2967D6",
+      "accent3": "#4029D6",
+      "squares": ["#E4EEF7", "#87DEEE", "#29BFD6", "#2967D6", "#4029D6"],
+      "portrait": ["#E4EEF7", "#AEEBF6", "#58CEE3", "#29BFD6", "#2967D6", "#4029D6", "#27188A"]
+    },
+    "dark": {
+      "card": "#0A0F1C",
+      "border": "#1B2845",
+      "text": "#F4F8FC",
+      "secondary": "#8EA3C2",
+      "accent1": "#29BFD6",
+      "accent2": "#2967D6",
+      "accent3": "#4029D6",
+      "squares": ["#111B30", "#1E2D5E", "#4029D6", "#2967D6", "#29BFD6"],
+      "portrait": ["#111B30", "#1A2254", "#4029D6", "#2967D6", "#29BFD6", "#6AD8EB", "#C2F4FC"]
+    }
+  }
+}
