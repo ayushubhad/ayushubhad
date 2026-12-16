@@ -374,17 +374,17 @@
   <rect class="l16" x="180" y="218" width="20" height="20" rx="4" fill="#29BFD6"/>
   <rect class="l16" x="204" y="218" width="20" height="20" rx="4" fill="#29BFD6"/>
   <rect class="l17" x="228" y="218" width="20" height="20" rx="4" fill="#29BFD6"/>
-  <rect class="l17" x="252" y="218" width="20" height="20" rx="4" fill="#2967D6"/>
-  <rect class="l17" x="36" y="242" width="20" height="20" rx="4" fill="#2967D6"/>
-  <rect class="l17" x="60" y="242" width="20" height="20" rx="4" fill="#2967D6"/>
+  <rect class="l17" x="252" y="218" width="20" height="20" rx="4" fill="#29BFD6"/>
+  <rect class="l17" x="36" y="242" width="20" height="20" rx="4" fill="#29BFD6"/>
+  <rect class="l17" x="60" y="242" width="20" height="20" rx="4" fill="#29BFD6"/>
   <rect class="l18" x="84" y="242" width="20" height="20" rx="4" fill="#2967D6"/>
   <rect class="l18" x="108" y="242" width="20" height="20" rx="4" fill="#2967D6"/>
   <rect class="l18" x="132" y="242" width="20" height="20" rx="4" fill="#2967D6"/>
   <rect class="l18" x="156" y="242" width="20" height="20" rx="4" fill="#2967D6"/>
   <rect class="l19" x="180" y="242" width="20" height="20" rx="4" fill="#2967D6"/>
   <rect class="l19" x="204" y="242" width="20" height="20" rx="4" fill="#2967D6"/>
-  <rect class="l19" x="228" y="242" width="20" height="20" rx="4" fill="#4029D6"/>
-  <rect class="l19" x="252" y="242" width="20" height="20" rx="4" fill="#4029D6"/>
+  <rect class="l19" x="228" y="242" width="20" height="20" rx="4" fill="#2967D6"/>
+  <rect class="l19" x="252" y="242" width="20" height="20" rx="4" fill="#2967D6"/>
   <rect class="l20" x="36" y="266" width="20" height="20" rx="4" fill="#4029D6"/>
   <rect class="l20" x="60" y="266" width="20" height="20" rx="4" fill="#4029D6"/>
   <rect class="l20" x="84" y="266" width="20" height="20" rx="4" fill="#4029D6"/>
@@ -392,7 +392,7 @@
   <rect class="l21" x="132" y="266" width="20" height="20" rx="4" fill="#4029D6"/>
   <rect class="l21" x="156" y="266" width="20" height="20" rx="4" fill="#4029D6"/>
   <rect class="l21" x="180" y="266" width="20" height="20" rx="4" fill="#4029D6"/>
-  <rect class="l21" x="204" y="266" width="20" height="20" rx="4" fill="#5B8FF9"/>
+  <rect class="l21" x="204" y="266" width="20" height="20" rx="4" fill="#4029D6"/>
   <rect class="l22" x="228" y="266" width="20" height="20" rx="4" fill="#5B8FF9"/>
   <rect class="l22" x="252" y="266" width="20" height="20" rx="4" fill="#5B8FF9"/>
   <rect class="l22" x="36" y="290" width="20" height="20" rx="4" fill="#5B8FF9"/>
@@ -400,7 +400,7 @@
   <rect class="l23" x="84" y="290" width="20" height="20" rx="4" fill="#5B8FF9"/>
   <rect class="l23" x="108" y="290" width="20" height="20" rx="4" fill="#5B8FF9"/>
   <rect class="l23" x="132" y="290" width="20" height="20" rx="4" fill="#5B8FF9"/>
-  <rect class="l23" x="156" y="290" width="20" height="20" rx="4" fill="#6ED6E8"/>
+  <rect class="l23" x="156" y="290" width="20" height="20" rx="4" fill="#5B8FF9"/>
   <rect class="l24" x="180" y="290" width="20" height="20" rx="4" fill="#6ED6E8"/>
   <rect class="l24" x="204" y="290" width="20" height="20" rx="4" fill="#6ED6E8"/>
   <rect class="l24" x="228" y="290" width="20" height="20" rx="4" fill="#87DEEE"/>
@@ -409,37 +409,37 @@
       <g>
         <rect x="314" y="83" width="14" height="14" rx="3.5" fill="#29BFD6"/>
         <text x="338" y="95" font-size="14" font-weight="600" fill="#0B162C">JavaScript</text>
-        <text x="594" y="95" text-anchor="end" font-size="13.5" font-weight="400" fill="#526582">68.8%</text>
+        <text x="594" y="95" text-anchor="end" font-size="13.5" font-weight="400" fill="#526582">71.9%</text>
       </g>
   
       <g>
         <rect x="314" y="121" width="14" height="14" rx="3.5" fill="#2967D6"/>
         <text x="338" y="133" font-size="14" font-weight="600" fill="#0B162C">EJS</text>
-        <text x="594" y="133" text-anchor="end" font-size="13.5" font-weight="400" fill="#526582">9.2%</text>
+        <text x="594" y="133" text-anchor="end" font-size="13.5" font-weight="400" fill="#526582">8.3%</text>
       </g>
   
       <g>
         <rect x="314" y="159" width="14" height="14" rx="3.5" fill="#4029D6"/>
         <text x="338" y="171" font-size="14" font-weight="600" fill="#0B162C">CSS</text>
-        <text x="594" y="171" text-anchor="end" font-size="13.5" font-weight="400" fill="#526582">9.0%</text>
+        <text x="594" y="171" text-anchor="end" font-size="13.5" font-weight="400" fill="#526582">8.1%</text>
       </g>
   
       <g>
         <rect x="314" y="197" width="14" height="14" rx="3.5" fill="#5B8FF9"/>
         <text x="338" y="209" font-size="14" font-weight="600" fill="#0B162C">HTML</text>
-        <text x="594" y="209" text-anchor="end" font-size="13.5" font-weight="400" fill="#526582">8.3%</text>
+        <text x="594" y="209" text-anchor="end" font-size="13.5" font-weight="400" fill="#526582">7.5%</text>
       </g>
   
       <g>
         <rect x="314" y="235" width="14" height="14" rx="3.5" fill="#6ED6E8"/>
         <text x="338" y="247" font-size="14" font-weight="600" fill="#0B162C">PLpgSQL</text>
-        <text x="594" y="247" text-anchor="end" font-size="13.5" font-weight="400" fill="#526582">2.7%</text>
+        <text x="594" y="247" text-anchor="end" font-size="13.5" font-weight="400" fill="#526582">2.4%</text>
       </g>
   
       <g>
         <rect x="314" y="273" width="14" height="14" rx="3.5" fill="#87DEEE"/>
         <text x="338" y="285" font-size="14" font-weight="600" fill="#0B162C">Other</text>
-        <text x="594" y="285" text-anchor="end" font-size="13.5" font-weight="400" fill="#526582">2.0%</text>
+        <text x="594" y="285" text-anchor="end" font-size="13.5" font-weight="400" fill="#526582">1.8%</text>
       </g>
   
 </svg>

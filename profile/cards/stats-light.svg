@@ -296,7 +296,7 @@
   <rect class="b14" x="522" y="228" width="18" height="18" rx="4" fill="#87DEEE"/>
   <rect class="b15" x="522" y="206" width="18" height="18" rx="4" fill="#29BFD6"/>
   
-    <text class="v0" x="91" y="86" text-anchor="middle" font-size="14" font-weight="700" fill="#0B162C">82</text>
+    <text class="v0" x="91" y="86" text-anchor="middle" font-size="14" font-weight="700" fill="#0B162C">69</text>
     <text x="91" y="318" text-anchor="middle" font-size="12.5" font-weight="400" fill="#526582">Commits</text>
   
     <text class="v1" x="201" y="196" text-anchor="middle" font-size="14" font-weight="700" fill="#0B162C">7</text>
@@ -308,7 +308,7 @@
     <text class="v3" x="421" y="262" text-anchor="middle" font-size="14" font-weight="700" fill="#0B162C">0</text>
     <text x="421" y="318" text-anchor="middle" font-size="12.5" font-weight="400" fill="#526582">Stars</text>
   
-    <text class="v4" x="531" y="196" text-anchor="middle" font-size="14" font-weight="700" fill="#0B162C">7</text>
+    <text class="v4" x="531" y="196" text-anchor="middle" font-size="14" font-weight="700" fill="#0B162C">6</text>
     <text x="531" y="318" text-anchor="middle" font-size="12.5" font-weight="400" fill="#526582">Repos</text>
   
 </svg>
